@@ -17,6 +17,8 @@ ResolveDesk is a lightweight, single-instance IT helpdesk application for managi
 
 ## Application preview
 
+[Open the live ResolveDesk demo](https://arunkrishna02.github.io/resolvedesk-devops-cicd/). You can create and edit sample tickets in your browser. Refreshing the page restores the sample data.
+
 ![ResolveDesk dashboard with fictional tickets](screenshots/dashboard.webp)
 
 | Ticket management | Service reports |
